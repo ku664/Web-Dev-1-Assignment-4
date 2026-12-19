@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Registration Form -->
+<section id="registration">
+    <h2>Event Registration Form</h2>
+
+    <form id="registrationForm" novalidate>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <small id="emailError" class="error"></small>
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone"
+               inputmode="numeric" required>
+        <small id="phoneError" class="error"></small>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password"
+               autocomplete="new-password" required>
+
+        <small id="passwordStrength"></small>
+        <small id="passwordError" class="error"></small>
+
+        <button type="submit">Register</button>
+
+        <p id="formMessage" role="status"></p>
+
+    </form>
+</section>
+
+<!-- Dynamic Events -->
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div id="eventList"></div>
+</section>
+
+<!-- Dark Mode -->
+<section id="theme">
+    <h2>Change Website Theme</h2>
+
+    <button id="darkModeBtn" type="button">
+        Enable Dark Mode
+    </button>
+</section>
+<script src="script.js"></script>
+    
+</body>
+</html>
